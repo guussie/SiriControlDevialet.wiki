@@ -19,5 +19,5 @@ All hardware and software elements of this project will be posted in this Wiki a
 Resources:
 ----------
 
-     [Serial on Raspberry Pi](https://pimylifeup.com/raspberry-pi-serial/)
+[Serial on Raspberry Pi](https://pimylifeup.com/raspberry-pi-serial/)
 
