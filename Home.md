@@ -1,4 +1,4 @@
-Welcome to the SiriControlDevialet wiki!
+### Welcome to the SiriControlDevialet wiki!
 
 This project is about creating appropriate equipment and software to control a Devialet Expert (Pro) player through Apple Homekit and Siri.
 
@@ -16,7 +16,7 @@ To overcome this problem, an IR receiver can be attached to the Raspberry Pi, al
 
 All hardware and software elements of this project will be posted in this Wiki as it is being developed.
 
-# Resources:
+### Resources:
 
 [Serial on Raspberry Pi](https://pimylifeup.com/raspberry-pi-serial/)
 
