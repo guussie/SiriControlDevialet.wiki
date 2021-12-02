@@ -16,3 +16,8 @@ To overcome this problem, an IR receiver can be attached to the Raspberry Pi, al
 
 All hardware and software elements of this project will be posted in this Wiki as it is being developed.
 
+Resources:
+----------
+
+     [Serial on Raspberry Pi](https://pimylifeup.com/raspberry-pi-serial/)
+
