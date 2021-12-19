@@ -20,3 +20,67 @@ All hardware and software elements of this project will be posted in this Wiki a
 
 [Serial on Raspberry Pi](https://pimylifeup.com/raspberry-pi-serial/)
 [Sending strings over Serial](https://forums.raspberrypi.com/viewtopic.php?t=219490)
+
+
+### Setting up the Devialet Expert
+
+Using the Expert Configurator, set up the RS232 port as follows:
+
+    115200 baud
+    No parity bit
+    8 bits
+    1 stop bit
+    No flow control
+
+Identifier:
+
+    Devialet
+
+Command acknowledge: Yes
+Auto change notification: Yes
+Echo chaining: No
+
+
+### Setting up IR
+
+
+### Setting up Python 3
+
+Install serial support for Python:
+
+    sudo apt-get install -y python3-serial
+
+
+### Setting up serial/RS232
+
+I have used a serial HAT from ....
+
+To find the name of the serial port:
+
+    dmesg | grep "tty"
+
+You should see something like this:
+
+    pi@ExpertRemote:/dev $ dmesg | grep "tty"
+    [    0.000000] Kernel command line: coherent_pool=1M snd_bcm2835.enable_compat_alsa=0 snd_bcm2835.enable_hdmi=1      bcm2708_fb.fbwidth=656 bcm2708_fb.fbheight=416 bcm2708_fb.fbdepth=16 bcm2708_fb.fbswap=1 vc_mem.mem_base=0x1fa00000 vc_mem.mem_size=0x20000000  console=tty1 root=PARTUUID=d091a409-02 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait
+    [    0.001609] printk: console [tty1] enabled
+    [    3.427474] 20201000.serial: ttyAMA0 at MMIO 0x20201000 (irq = 81, base_baud = 0) is a PL011 rev2
+
+In my case, the serial file is located and named:
+
+    /dev/ttyAMA0
+
+Create a test file to test sending commands through serial to the Devialet Expert:
+
+    cd
+    sudo nano test serial.py
+
+Enter the following code:
+
+    import serial
+    
+    ser = serial.Serial(port='/dev/ttyAMA0', baudrate=115200, bytesize=8, parity='N', stopbits=1, timeout=None)
+    #ser.open()
+    ser.write(b'[Devialet>MUTE=1]')
+    ser.close()
+
