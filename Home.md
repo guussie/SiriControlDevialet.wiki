@@ -37,7 +37,9 @@ Identifier:
     Devialet
 
 Command acknowledge: Yes
+
 Auto change notification: Yes
+
 Echo chaining: No
 
 
@@ -66,7 +68,7 @@ You should see something like this:
     [    0.001609] printk: console [tty1] enabled
     [    3.427474] 20201000.serial: ttyAMA0 at MMIO 0x20201000 (irq = 81, base_baud = 0) is a PL011 rev2
 
-In my case, the serial file is located and named:
+In my case, the serial file is located at and named:
 
     /dev/ttyAMA0
 
