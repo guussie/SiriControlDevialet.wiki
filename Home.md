@@ -42,9 +42,9 @@ Auto change notification: Yes
 
 Echo chaining: No
 
-
 ### Setting up IR
 
+[to be added]
 
 ### Setting up Python 3
 
