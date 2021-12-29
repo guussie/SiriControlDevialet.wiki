@@ -80,6 +80,7 @@ Create a test file to test sending commands through serial to the Devialet Exper
 
 Enter the following code:
 
+    #!/usr/bin/env python
     import serial
     
     ser = serial.Serial(port='/dev/ttyAMA0', baudrate=115200, bytesize=8, parity='N', stopbits=1, timeout=None)
